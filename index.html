@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filipe Saulo · Full Stack Developer (.NET, React, React Native)</title>
+<meta name="description" content="Full Stack Developer (.NET, React, React Native) in Curitiba, Brazil. Portfolio with the Family Vault case study: .NET 8 API, React Native app and React admin panel, live on Azure.">
+<meta property="og:title" content="Filipe Saulo · Full Stack Developer">
+<meta property="og:description" content=".NET 8, React and React Native. Case study: Family Vault, a personal finance system with AI bill reading, live on Azure.">
+<meta property="og:url" content="https://filipesaulo.com.br/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f5c'/%3E%3Ctext x='32' y='42' font-family='system-ui,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EFS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>
+  // Language: saved choice, else browser language (pt* -> pt), else English.
+  (function () {
+    var saved = localStorage.getItem("lang");
+    var lang = saved || ((navigator.language || "").toLowerCase().indexOf("pt") === 0 ? "pt" : "en");
+    document.documentElement.dataset.lang = lang;
+    document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="pt">Pular para o conteúdo</span></a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Filipe Saulo</a>
+    <nav class="links" aria-label="Sections">
+      <a href="#family-vault"><span lang="en">Project</span><span lang="pt">Projeto</span></a>
+      <a href="#experience"><span lang="en">Experience</span><span lang="pt">Experiência</span></a>
+      <a href="#skills">Skills</a>
+      <a href="#contact"><span lang="en">Contact</span><span lang="pt">Contato</span></a>
+    </nav>
+    <button class="lang-toggle" type="button" id="lang-toggle">
+      <span lang="en" aria-label="Ver em português">PT</span><span lang="pt" aria-label="View in English">EN</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- Hero -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Curitiba, Brazil · <span lang="en">open to remote</span><span lang="pt">aberto a remoto</span></p>
+    <div class="hero-id">
+      <img class="avatar" src="assets/filipe.jpg" alt="Filipe Saulo" width="96" height="96">
+      <h1>Filipe Saulo</h1>
+    </div>
+    <p class="role">Full Stack Developer · .NET · React · React Native</p>
+    <p class="lead" lang="en">
+      I build APIs in C# / ASP.NET Core, web apps in React and mobile apps in React Native. At work I worked on the
+      migration of a production B2B platform from legacy PHP to .NET 8 and React. On my own, I built and shipped
+      Family Vault, end to end, with AI features, tests and cloud deploy.
+    </p>
+    <p class="lead" lang="pt">
+      Construo APIs em C# / ASP.NET Core, aplicações web em React e apps em React Native. No trabalho, trabalhei na
+      migração de uma plataforma B2B em produção do PHP legado para .NET 8 e React. Por conta própria, construí e
+      coloquei no ar o Family Vault, de ponta a ponta, com IA, testes e deploy na nuvem.
+    </p>
+    <div class="actions">
+      <a class="btn primary" href="#family-vault"><span lang="en">See the case study</span><span lang="pt">Ver o estudo de caso</span></a>
+      <a class="btn" href="https://github.com/Filipe-Saulo">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/filipesaulo/">LinkedIn</a>
+      <a class="btn" href="mailto:filipeunithing@gmail.com">E-mail</a>
+    </div>
+  </div>
+</section>
+
+<!-- Case study -->
+<section id="family-vault">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="en">Case study</span><span lang="pt">Estudo de caso</span></p>
+    <div class="project-head">
+      <img src="assets/family-vault-icon.png" alt="" width="64" height="64">
+      <h2>Family Vault</h2>
+    </div>
+    <p class="impact" lang="en">
+      A personal finance system in three parts: a .NET 8 API, an Android app and a web admin panel. AI reads bills
+      from Gmail, photos and PDFs and turns speech into transactions, and nothing is saved until the user confirms.
+      Live on Azure, with automated tests, AI evals in CI and deploy on every merge.
+    </p>
+    <p class="impact" lang="pt">
+      Um sistema de finanças pessoais em três partes: API .NET 8, app Android e painel web de administração. A IA lê
+      contas do Gmail, de fotos e de PDFs e transforma fala em lançamentos, e nada é gravado sem a confirmação do
+      usuário. No ar na Azure, com testes automatizados, evals da IA no CI e deploy a cada merge.
+    </p>
+
+    <figure class="video">
+      <div class="player" data-video="demo"><span lang="en">Demo video coming soon</span><span lang="pt">Vídeo de demonstração em breve</span></div>
+      <figcaption><span lang="en">8-minute walkthrough: for the Android app and then the web admin panel, a use case diagram, a sequence diagram and the screen recording (Gmail and photo bill import with Claude, approval, voice entries, recurring, MCP; sign-in, session refresh and the read-only demo account), with captions on how each part works inside. Waits are sped up and marked on screen.</span><span lang="pt">Walkthrough de 8 minutos: para o app Android e depois para o painel web, um diagrama de casos de uso, um de sequência e a gravação da tela (importação de contas do Gmail e por foto com o Claude, aprovação, lançamentos por voz, recorrência, MCP; login, renovação da sessão e a conta demo só leitura), com legendas explicando como cada parte funciona por dentro. As esperas estão aceleradas e marcadas na tela.</span></figcaption>
+    </figure>
+
+    <div class="links-row">
+      <a class="btn primary" href="https://familyvault.filipesaulo.com.br"><span lang="en">Live demo</span><span lang="pt">Demo no ar</span></a>
+      <a class="btn" href="https://github.com/Filipe-Saulo/Family-Vault-Api">API (.NET 8)</a>
+      <a class="btn" href="https://github.com/Filipe-Saulo/family-vault-app">App (React Native)</a>
+      <a class="btn" href="https://github.com/Filipe-Saulo/Family-Vault-Web">Web (React)</a>
+    </div>
+    <p class="demo-box">
+      <span lang="en"><strong>Read-only demo account:</strong></span><span lang="pt"><strong>Conta demo, só leitura:</strong></span>
+      <code>demo@familyvault.filipesaulo.com.br</code> / <code>Demo@Vault2026</code><br>
+      <span class="muted" lang="en">Runs on a free tier that sleeps when idle, so the first request can take a few seconds.</span>
+      <span class="muted" lang="pt">Roda num servidor gratuito que dorme sem uso, então o primeiro acesso pode levar alguns segundos.</span>
+    </p>
+
+    <!-- Problem and role -->
+    <div class="block">
+      <h3><span lang="en">The problem and my role</span><span lang="pt">O problema e o meu papel</span></h3>
+      <p lang="en">
+        Bills arrive by e-mail as PDFs (some password-protected), the same bill is often sent twice, and typing every
+        expense by hand is the step people give up on. Family Vault reads the bill, suggests the category and leaves
+        the final decision to the user. I designed and built all three repositories alone: the contracts, the
+        database, the AI integration, the tests, the cloud setup and the CI/CD pipelines.
+      </p>
+      <p lang="pt">
+        As contas chegam por e-mail em PDF (algumas com senha), o mesmo boleto costuma vir duas vezes, e digitar cada
+        gasto à mão é onde as pessoas desistem. O Family Vault lê a conta, sugere a categoria e deixa a decisão final
+        com o usuário. Desenhei e construí sozinho os três repositórios: contratos, banco, integração com a IA,
+        testes, nuvem e pipelines de CI/CD.
+      </p>
+    </div>
+
+    <!-- Architecture -->
+    <div class="block">
+      <h3><span lang="en">Architecture</span><span lang="pt">Arquitetura</span></h3>
+      <div class="arch" role="img" aria-label="Android app, web panel and MCP clients call the .NET 8 API on Azure Container Apps, which uses Azure SQL, Claude, the Gmail API and e-mail/SMS providers. GitHub Actions tests and deploys on every merge.">
+        <svg viewBox="0 0 900 320" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path class="edge" d="M220 58 C 280 58, 280 115, 330 115"/>
+          <path class="edge" d="M220 150 L 330 150"/>
+          <path class="edge" d="M220 242 C 280 242, 280 185, 330 185"/>
+          <path class="edge" d="M570 150 C 625 150, 625 43, 680 43"/>
+          <path class="edge" d="M570 150 C 625 150, 625 109, 680 109"/>
+          <path class="edge" d="M570 150 C 625 150, 625 175, 680 175"/>
+          <path class="edge" d="M570 150 C 625 150, 625 241, 680 241"/>
+
+          <rect class="box" x="20" y="30" width="200" height="56" rx="10"/>
+          <text class="bold" x="36" y="54">Android app</text><text class="small" x="36" y="73">React Native · Expo</text>
+          <rect class="box" x="20" y="122" width="200" height="56" rx="10"/>
+          <text class="bold" x="36" y="146">Web admin panel</text><text class="small" x="36" y="165">React · Vite · nginx</text>
+          <rect class="box" x="20" y="214" width="200" height="56" rx="10"/>
+          <text class="bold" x="36" y="238">MCP client</text><text class="small" x="36" y="257">read-only, personal token</text>
+
+          <rect class="box core" x="330" y="90" width="240" height="120" rx="12"/>
+          <text class="bold" x="350" y="122">API · .NET 8</text>
+          <text class="small" x="350" y="146">Controller → Service → Repository</text>
+          <text class="small" x="350" y="166">Identity · JWT · EF Core</text>
+          <text class="small" x="350" y="186">Azure Container Apps (scale to zero)</text>
+
+          <rect class="box" x="680" y="20" width="200" height="46" rx="10"/>
+          <text x="696" y="48">Azure SQL</text>
+          <rect class="box" x="680" y="86" width="200" height="46" rx="10"/>
+          <text x="696" y="114">Claude (Anthropic)</text>
+          <rect class="box" x="680" y="152" width="200" height="46" rx="10"/>
+          <text x="696" y="180">Gmail API (read-only)</text>
+          <rect class="box" x="680" y="218" width="200" height="46" rx="10"/>
+          <text x="696" y="246">E-mail / SMS codes</text>
+
+          <text class="small" x="20" y="305">GitHub Actions: unit + integration tests, AI evals → Docker image on GHCR → deploy to Azure via OIDC on every merge to main</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Highlights -->
+    <div class="block">
+      <h3><span lang="en">What is inside</span><span lang="pt">O que tem dentro</span></h3>
+      <div class="grid-2">
+        <div class="card">
+          <h3><span lang="en">AI with a human in the loop</span><span lang="pt">IA com confirmação humana</span></h3>
+          <ul lang="en">
+            <li>Bills read from Gmail, photos or PDFs by Claude; every one goes to "To review" first</li>
+            <li>Password-protected PDFs: enter the password or just the amount; falls back to the e-mail body</li>
+            <li>Duplicate bills (re-sent e-mails, second copies) are flagged, never dropped</li>
+            <li>Voice entry: speech becomes transaction cards to confirm</li>
+            <li>Read-only MCP server so an AI client can query your own finances</li>
+          </ul>
+          <ul lang="pt">
+            <li>Contas lidas do Gmail, de fotos ou de PDFs pelo Claude; todas passam antes por "Para revisar"</li>
+            <li>PDF com senha: informar a senha ou só o valor; tenta antes o corpo do e-mail</li>
+            <li>Contas duplicadas (reenvio, segunda via) são marcadas, nunca descartadas</li>
+            <li>Cadastro por voz: a fala vira cartões de lançamento para confirmar</li>
+            <li>Servidor MCP só leitura para um cliente de IA consultar as próprias finanças</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3><span lang="en">Security</span><span lang="pt">Segurança</span></h3>
+          <ul lang="en">
+            <li>Per-device sessions; refresh tokens stored only as SHA-256 hashes</li>
+            <li>Refresh token rotation with reuse detection</li>
+            <li>Account lockout and a generic 401 that never reveals which accounts exist</li>
+            <li>Roles plus permission claims; ownership checked in the Service layer</li>
+            <li>Rate limiting on auth endpoints; secrets never in the repository</li>
+          </ul>
+          <ul lang="pt">
+            <li>Sessão por aparelho; refresh tokens guardados só como hash SHA-256</li>
+            <li>Rotação do refresh token com detecção de reuso</li>
+            <li>Bloqueio de conta e 401 genérico que não revela quais contas existem</li>
+            <li>Papéis e permissões por claim; dono do registro conferido no Service</li>
+            <li>Rate limiting nas rotas de autenticação; segredos nunca no repositório</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3><span lang="en">Cloud and cost</span><span lang="pt">Nuvem e custo</span></h3>
+          <ul lang="en">
+            <li>API on Azure Container Apps scaling to zero, Azure SQL free tier, web panel in an nginx container</li>
+            <li>Deploy via OIDC (no stored secret); migrations run as a separate job</li>
+            <li>Budget alert wired to an Automation runbook that stops the apps if the monthly cap is hit</li>
+            <li>Public read-only demo account seeded with a fictional family</li>
+          </ul>
+          <ul lang="pt">
+            <li>API no Azure Container Apps escalando a zero, Azure SQL gratuito, painel num container nginx</li>
+            <li>Deploy por OIDC (sem segredo guardado); migrations num job separado</li>
+            <li>Alerta de orçamento ligado a um runbook do Automation que para os apps se o teto do mês chegar</li>
+            <li>Conta demo pública só leitura, com uma família fictícia</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3><span lang="en">Quality</span><span lang="pt">Qualidade</span></h3>
+          <ul lang="en">
+            <li>API: 780 unit tests and 427 integration tests through the real HTTP pipeline</li>
+            <li>AI evals in CI, including prompt-injection cases in bill content</li>
+            <li>Web: 140 Vitest tests · App: 160 Jest tests</li>
+            <li>Docker image smoke-tested against a throwaway SQL Server in CI</li>
+            <li>App and panel in English and Portuguese; currency per user</li>
+          </ul>
+          <ul lang="pt">
+            <li>API: 780 testes unitários e 427 de integração pelo pipeline HTTP real</li>
+            <li>Evals da IA no CI, com casos de prompt injection no conteúdo das contas</li>
+            <li>Web: 140 testes no Vitest · App: 160 testes no Jest</li>
+            <li>Imagem Docker testada no CI contra um SQL Server descartável</li>
+            <li>App e painel em inglês e português; moeda por usuário</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decisions -->
+    <div class="block">
+      <h3><span lang="en">Decisions and trade-offs</span><span lang="pt">Decisões e trocas</span></h3>
+      <ul class="decisions" lang="en">
+        <li><strong>AI never writes on its own.</strong> Extraction only proposes; confirming creates the expense on the due date. Slower than auto-import, but a wrong amount never reaches the books.</li>
+        <li><strong>Scale to zero instead of an always-on VM.</strong> A visitor can try it any time at close to zero cost; the price is a cold start of a few seconds, which the login screen tells the user about.</li>
+        <li><strong>The database is the job queue, and the worker lives inside the API.</strong> Each bill is claimed with a conditional UPDATE and retried up to 3 times, with no broker to run or pay for; the catch is that it only processes while the API is awake. With real users it would become a scheduled job, then a message queue fed by Gmail push notifications (<a href="https://github.com/Filipe-Saulo/Family-Vault-Api#known-trade-offs">known trade-offs</a>).</li>
+        <li><strong>Separate login and refresh routes per client.</strong> The web panel keeps the refresh token in an HttpOnly cookie and the app in the OS keystore, instead of the API guessing who is calling.</li>
+        <li><strong>A demo account instead of an APK or a store listing.</strong> Recruiters see the real system without installing anything, and the demo cannot touch real data.</li>
+      </ul>
+      <ul class="decisions" lang="pt">
+        <li><strong>A IA nunca grava sozinha.</strong> A extração só propõe; confirmar cria a despesa na data de vencimento. É mais lento que importar direto, mas um valor errado nunca entra nas contas.</li>
+        <li><strong>Escalar a zero em vez de uma VM sempre ligada.</strong> O visitante testa a qualquer hora com custo perto de zero; o preço é uma partida a frio de alguns segundos, que a tela de login avisa.</li>
+        <li><strong>O banco é a fila de trabalho, e o worker roda dentro da API.</strong> Cada conta é reservada com um UPDATE condicional e tentada até 3 vezes, sem broker para manter ou pagar; o preço é que ele só processa com a API acordada. Com usuários reais, viraria um job agendado e depois uma fila de mensagens alimentada pelo push do Gmail (<a href="https://github.com/Filipe-Saulo/Family-Vault-Api#known-trade-offs">trocas conhecidas</a>).</li>
+        <li><strong>Rotas de login e refresh próprias de cada cliente.</strong> O painel guarda o refresh num cookie HttpOnly e o app no cofre do sistema, em vez de a API adivinhar quem está chamando.</li>
+        <li><strong>Conta demo em vez de APK ou loja.</strong> O recrutador vê o sistema real sem instalar nada, e a demo não alcança dados reais.</li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <h3>Stack</h3>
+      <ul class="chips">
+        <li>C#</li><li>.NET 8</li><li>ASP.NET Core</li><li>EF Core</li><li>ASP.NET Identity</li><li>SQL Server / Azure SQL</li>
+        <li>xUnit</li><li>React 19</li><li>TypeScript</li><li>Vite</li><li>TanStack Query</li><li>Zod</li><li>Tailwind</li>
+        <li>React Native</li><li>Expo</li><li>Zustand</li><li>Claude API</li><li>MCP</li><li>Docker</li>
+        <li>GitHub Actions</li><li>Azure Container Apps</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="experience">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="en">Experience</span><span lang="pt">Experiência</span></p>
+    <h2><span lang="en">Where I work</span><span lang="pt">Onde trabalho</span></h2>
+
+    <div class="job">
+      <div class="when">09/2024 – <span lang="en">present</span><span lang="pt">atual</span></div>
+      <div>
+        <h3>Full Stack Developer · Bike Fácil</h3>
+        <p class="muted" lang="en">B2B bike-sharing platform used by several client companies. Junior since 04/2026, trainee 05/2025 – 04/2026.</p>
+        <p class="muted" lang="pt">Plataforma B2B de bicicletas compartilhadas usada por várias empresas clientes. Júnior desde 04/2026, trainee de 05/2025 a 04/2026.</p>
+        <ul lang="en">
+          <li>Worked on the migration of the legacy PHP backend and web app to an ASP.NET Core 8 API (EF Core, Identity, JWT) and a React + TypeScript SPA. The migration is complete.</li>
+          <li>Maintain a second ASP.NET Core API built with vertical slices, and the React Native app (releases on Google Play and the App Store).</li>
+          <li>Integrated payment gateways (Cielo: Pix, credit and debit; PagBank), IoT devices and the Azure DevOps API.</li>
+          <li>Make technical decisions for a 4-person Scrum team: endpoint standards, table modeling and library choices; review pull requests; deploy to Azure through CI/CD.</li>
+        </ul>
+        <ul lang="pt">
+          <li>Trabalhei na migração do backend e do web em PHP legado para uma API ASP.NET Core 8 (EF Core, Identity, JWT) e uma SPA em React + TypeScript. A migração está concluída.</li>
+          <li>Mantenho uma segunda API ASP.NET Core em vertical slices e o app React Native (publicações na Google Play e na App Store).</li>
+          <li>Integrei gateways de pagamento (Cielo: Pix, crédito e débito; PagBank), dispositivos IoT e a API do Azure DevOps.</li>
+          <li>Tomo decisões técnicas num time Scrum de 4 pessoas: padrão de endpoints, modelagem de tabelas e escolha de bibliotecas; reviso pull requests; deploy na Azure por CI/CD.</li>
+        </ul>
+        <ul class="chips"><li>C#</li><li>.NET 8</li><li>EF Core</li><li>MySQL</li><li>React</li><li>React Native</li><li>PHP</li><li>Azure DevOps</li></ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">2019 – 2024</div>
+      <div>
+        <h3><span lang="en">Earlier</span><span lang="pt">Antes</span></h3>
+        <ul lang="en">
+          <li>Full Stack Development Intern · Inspira Rede de Educadores (2019–2020): internal web apps in C#, ASP.NET MVC, AngularJS and SQL Server.</li>
+          <li>Front End Development Intern · Agência Curitiba de Desenvolvimento (2021–2022): institutional websites.</li>
+          <li>IT support and NOC (2022–2024).</li>
+        </ul>
+        <ul lang="pt">
+          <li>Estágio em desenvolvimento full stack · Inspira Rede de Educadores (2019–2020): sistemas internos em C#, ASP.NET MVC, AngularJS e SQL Server.</li>
+          <li>Estágio em front end · Agência Curitiba de Desenvolvimento (2021–2022): sites institucionais.</li>
+          <li>Suporte de TI e NOC (2022–2024).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when"><span lang="en">Education</span><span lang="pt">Formação</span></div>
+      <div>
+        <ul lang="en">
+          <li>Associate degree (Tecnólogo) in Systems Analysis and Development · UniOpet (2023–2025)</li>
+          <li>Software Design and Architecture Specialization · University of Alberta, Coursera (in progress)</li>
+          <li>Portuguese (native) · English (B2)</li>
+        </ul>
+        <ul lang="pt">
+          <li>Tecnólogo em Análise e Desenvolvimento de Sistemas · UniOpet (2023–2025)</li>
+          <li>Software Design and Architecture Specialization · University of Alberta, Coursera (em andamento)</li>
+          <li>Português (nativo) · Inglês (B2)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <div class="wrap">
+    <p class="eyebrow">Skills</p>
+    <h2><span lang="en">What I work with</span><span lang="pt">Com o que trabalho</span></h2>
+    <div class="skills">
+      <div class="card"><h3>Backend</h3><p>C#, ASP.NET Core (.NET 8), EF Core, ASP.NET Identity, JWT, REST, Serilog, Swagger, <span lang="en">layered and vertical slice architecture</span><span lang="pt">arquitetura em camadas e vertical slice</span></p></div>
+      <div class="card"><h3>Frontend</h3><p>React, TypeScript, Vite, TanStack Query, Zustand, React Hook Form, Zod, Tailwind CSS</p></div>
+      <div class="card"><h3>Mobile</h3><p>React Native, Expo, React Navigation, Reanimated, Vision Camera, MMKV, <span lang="en">Google Play releases</span><span lang="pt">publicação na Google Play</span></p></div>
+      <div class="card"><h3><span lang="en">Data and cloud</span><span lang="pt">Dados e nuvem</span></h3><p>SQL Server, Azure SQL, MySQL, Azure Container Apps, Docker, GitHub Actions, Azure DevOps</p></div>
+      <div class="card"><h3><span lang="en">Quality</span><span lang="pt">Qualidade</span></h3><p>xUnit, Moq, FluentAssertions, <span lang="en">integration tests</span><span lang="pt">testes de integração</span>, Jest, Vitest, code review</p></div>
+      <div class="card"><h3><span lang="en">AI in the product</span><span lang="pt">IA no produto</span></h3><p>Claude API, <span lang="en">document extraction, evals, MCP servers</span><span lang="pt">extração de documentos, evals, servidores MCP</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="en">Contact</span><span lang="pt">Contato</span></p>
+    <h2><span lang="en">Let's talk</span><span lang="pt">Vamos conversar</span></h2>
+    <p class="lead" lang="en">I'm looking for a full stack, .NET or React Native role, remote or in Curitiba.</p>
+    <p class="lead" lang="pt">Busco uma vaga full stack, .NET ou React Native, remota ou em Curitiba.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:filipeunithing@gmail.com">filipeunithing@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/filipesaulo/">LinkedIn</a>
+      <a class="btn" href="https://github.com/Filipe-Saulo">GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span lang="en">Updated December 2026 · Plain HTML and CSS on GitHub Pages.</span>
+    <span lang="pt">Atualizado em dezembro de 2026 · HTML e CSS simples no GitHub Pages.</span>
+  </div>
+</footer>
+
+<script>
+  // Language toggle
+  document.getElementById("lang-toggle").addEventListener("click", function () {
+    var next = document.documentElement.dataset.lang === "pt" ? "en" : "pt";
+    document.documentElement.dataset.lang = next;
+    document.documentElement.lang = next === "pt" ? "pt-BR" : "en";
+    localStorage.setItem("lang", next);
+  });
+
+  // Demo videos: fill in the YouTube video ids when they are published.
+  // The player only loads on click (thumbnail first), so the page stays light.
+  var VIDEOS = { demo: "5lFzfAay-uk" };
+  document.querySelectorAll(".player[data-video]").forEach(function (el) {
+    var id = VIDEOS[el.dataset.video];
+    if (!id) return;
+    el.className = "player ready";
+    el.innerHTML = '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy">' +
+      '<button class="play" type="button" aria-label="Play video"></button>';
+    el.addEventListener("click", function () {
+      el.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id +
+        '?autoplay=1&rel=0" title="Family Vault demo" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+    }, { once: true });
+  });
+</script>
+</body>
+</html>
