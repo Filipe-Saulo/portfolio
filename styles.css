@@ -162,6 +162,10 @@ h3 { font-size: 19px; }
 .job li { margin: 6px 0; }
 .job .chips { margin-top: 10px; }
 
+/* Education */
+.edu { margin: 12px 0 0; padding-left: 18px; }
+.edu li { margin: 6px 0; }
+
 /* Skills */
 .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 18px; }
 .skills .card p { margin: 0; font-size: 15.5px; }
