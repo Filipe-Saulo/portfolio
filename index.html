@@ -107,8 +107,8 @@
     <p class="demo-box">
       <span lang="en"><strong>Read-only demo account:</strong></span><span lang="pt"><strong>Conta demo, só leitura:</strong></span>
       <code>demo@familyvault.filipesaulo.com.br</code> / <code>Demo@Vault2026</code><br>
-      <span class="muted" lang="en">Runs on a free tier that sleeps when idle, so the first request can take a few seconds.</span>
-      <span class="muted" lang="pt">Roda num servidor gratuito que dorme sem uso, então o primeiro acesso pode levar alguns segundos.</span>
+      <span class="muted" lang="en">The demo is the web admin panel; the Android app, where the AI features are, is in the video below. It runs on a free tier that sleeps when idle, so the first request can take a few seconds.</span>
+      <span class="muted" lang="pt">A demo é o painel web de administração; o app Android, onde ficam os recursos de IA, está no vídeo abaixo. Ela roda num servidor gratuito que dorme sem uso, então o primeiro acesso pode levar alguns segundos.</span>
     </p>
 
     <!-- Screens -->
@@ -145,11 +145,21 @@
         the final decision to the user. I designed and built all three repositories alone: the contracts, the
         database, the AI integration, the tests, the cloud setup and the CI/CD pipelines.
       </p>
+      <p lang="en">
+        The API and the web panel started in January 2026 and the Android app in August 2026. Bill reading with AI,
+        the Gmail import and the MCP server came in November 2026, the deploy to Azure and the demo account at the
+        end of that month, and voice entry in December 2026.
+      </p>
       <p lang="pt">
         As contas chegam por e-mail em PDF (algumas com senha), o mesmo boleto costuma vir duas vezes, e digitar cada
         gasto à mão é onde as pessoas desistem. O Family Vault lê a conta, sugere a categoria e deixa a decisão final
         com o usuário. Desenhei e construí sozinho os três repositórios: contratos, banco, integração com a IA,
         testes, nuvem e pipelines de CI/CD.
+      </p>
+      <p lang="pt">
+        A API e o painel web começaram em janeiro de 2026 e o app Android em agosto de 2026. A leitura de contas com
+        IA, a importação do Gmail e o servidor MCP vieram em novembro de 2026, o deploy na Azure e a conta demo no
+        fim desse mês, e o cadastro por voz em dezembro de 2026.
       </p>
     </div>
 
@@ -229,15 +239,15 @@
         <div class="card">
           <h3><span lang="en">Quality</span><span lang="pt">Qualidade</span></h3>
           <ul lang="en">
-            <li>API: 780 unit tests and 427 integration tests through the real HTTP pipeline</li>
-            <li>AI evals in CI, including prompt-injection cases in bill content</li>
+            <li>API: 780 unit tests and 427 integration tests through the real HTTP pipeline, with 91.1% line coverage</li>
+            <li>AI evals in CI: 41 fictional cases, including prompt-injection attempts in bill content</li>
             <li>Web: 140 Vitest tests · App: 160 Jest tests</li>
             <li>Docker image smoke-tested against a throwaway SQL Server in CI</li>
             <li>App and panel in English and Portuguese; currency per user</li>
           </ul>
           <ul lang="pt">
-            <li>API: 780 testes unitários e 427 de integração pelo pipeline HTTP real</li>
-            <li>Evals da IA no CI, com casos de prompt injection no conteúdo das contas</li>
+            <li>API: 780 testes unitários e 427 de integração pelo pipeline HTTP real, com 91,1% de cobertura de linhas</li>
+            <li>Evals da IA no CI: 41 casos fictícios, com tentativas de prompt injection no conteúdo das contas</li>
             <li>Web: 140 testes no Vitest · App: 160 testes no Jest</li>
             <li>Imagem Docker testada no CI contra um SQL Server descartável</li>
             <li>App e painel em inglês e português; moeda por usuário</li>
@@ -251,17 +261,34 @@
       <h3><span lang="en">Decisions and trade-offs</span><span lang="pt">Decisões e trocas</span></h3>
       <ul class="decisions" lang="en">
         <li><strong>AI never writes on its own.</strong> Extraction only proposes; confirming creates the expense on the due date. Slower than auto-import, but a wrong amount never reaches the books.</li>
-        <li><strong>Scale to zero instead of an always-on VM.</strong> A visitor can try it any time at close to zero cost; the price is a cold start of a few seconds, which the login screen tells the user about.</li>
+        <li><strong>Scale to zero instead of an always-on VM.</strong> A visitor can try it any time at close to zero cost, where keeping the container always on would cost roughly US$ 10-15/month; the price is a cold start of a few seconds, which the login screen tells the user about.</li>
         <li><strong>The database is the job queue, and the worker lives inside the API.</strong> Each bill is claimed with a conditional UPDATE and retried up to 3 times, with no broker to run or pay for; the catch is that it only processes while the API is awake. With real users it would become a scheduled job, then a message queue fed by Gmail push notifications (<a href="https://github.com/Filipe-Saulo/Family-Vault-Api#known-trade-offs">known trade-offs</a>).</li>
         <li><strong>Separate login and refresh routes per client.</strong> The web panel keeps the refresh token in an HttpOnly cookie and the app in the OS keystore, instead of the API guessing who is calling.</li>
-        <li><strong>A demo account instead of an APK or a store listing.</strong> Recruiters see the real system without installing anything, and the demo cannot touch real data.</li>
+        <li><strong>A demo account instead of an APK or a store listing.</strong> Recruiters open the real web panel without installing anything and see the Android app in the video, and the demo cannot touch real data.</li>
       </ul>
       <ul class="decisions" lang="pt">
         <li><strong>A IA nunca grava sozinha.</strong> A extração só propõe; confirmar cria a despesa na data de vencimento. É mais lento que importar direto, mas um valor errado nunca entra nas contas.</li>
-        <li><strong>Escalar a zero em vez de uma VM sempre ligada.</strong> O visitante testa a qualquer hora com custo perto de zero; o preço é uma partida a frio de alguns segundos, que a tela de login avisa.</li>
+        <li><strong>Escalar a zero em vez de uma VM sempre ligada.</strong> O visitante testa a qualquer hora com custo perto de zero, quando manter o container sempre ligado custaria cerca de US$ 10-15/mês; o preço é uma partida a frio de alguns segundos, que a tela de login avisa.</li>
         <li><strong>O banco é a fila de trabalho, e o worker roda dentro da API.</strong> Cada conta é reservada com um UPDATE condicional e tentada até 3 vezes, sem broker para manter ou pagar; o preço é que ele só processa com a API acordada. Com usuários reais, viraria um job agendado e depois uma fila de mensagens alimentada pelo push do Gmail (<a href="https://github.com/Filipe-Saulo/Family-Vault-Api#known-trade-offs">trocas conhecidas</a>).</li>
         <li><strong>Rotas de login e refresh próprias de cada cliente.</strong> O painel guarda o refresh num cookie HttpOnly e o app no cofre do sistema, em vez de a API adivinhar quem está chamando.</li>
-        <li><strong>Conta demo em vez de APK ou loja.</strong> O recrutador vê o sistema real sem instalar nada, e a demo não alcança dados reais.</li>
+        <li><strong>Conta demo em vez de APK ou loja.</strong> O recrutador abre o painel web real sem instalar nada e vê o app Android no vídeo, e a demo não alcança dados reais.</li>
+      </ul>
+    </div>
+
+    <!-- What I would do differently -->
+    <div class="block">
+      <h3><span lang="en">What I would do differently in production</span><span lang="pt">O que eu faria diferente em produção</span></h3>
+      <ul class="decisions" lang="en">
+        <li><strong>Take the worker out of the API.</strong> The same code would run as a scheduled Container Apps Job on a provisioned database, and later behind a message queue (Service Bus, scaled 0 to N by KEDA) fed by Gmail push notifications instead of polling.</li>
+        <li><strong>Claim the Gmail scan like the documents.</strong> Today the scan is picked with a plain read, which is safe only because the API runs with a maximum of 1 replica; scaling out would need the same conditional claim there.</li>
+        <li><strong>Push instead of client polling.</strong> The app polls the scan every 3 s for at most 2 minutes; at scale, push (FCM) or server-sent events would replace it.</li>
+        <li><strong>No cold start.</strong> A minimum of 1 replica removes it, at roughly US$ 10-15/month for the container.</li>
+      </ul>
+      <ul class="decisions" lang="pt">
+        <li><strong>Tirar o worker de dentro da API.</strong> O mesmo código rodaria como um job agendado do Container Apps num banco provisionado e, depois, atrás de uma fila de mensagens (Service Bus, escalada de 0 a N pelo KEDA) alimentada pelo push do Gmail em vez de polling.</li>
+        <li><strong>Reservar a varredura do Gmail como os documentos.</strong> Hoje a varredura é escolhida com uma leitura simples, o que só é seguro porque a API roda com no máximo 1 réplica; escalar exigiria ali a mesma reserva condicional.</li>
+        <li><strong>Push em vez de polling nos clientes.</strong> O app consulta a varredura a cada 3 s por no máximo 2 minutos; em escala, push (FCM) ou server-sent events entrariam no lugar.</li>
+        <li><strong>Sem partida a frio.</strong> Um mínimo de 1 réplica acaba com ela, por cerca de US$ 10-15/mês do container.</li>
       </ul>
     </div>
 
