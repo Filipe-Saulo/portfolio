@@ -9,7 +9,17 @@
 <meta property="og:description" content=".NET, React and React Native. Case study: Family Vault, a personal finance system with AI bill reading, live on Azure.">
 <meta property="og:url" content="https://filipesaulo.com.br/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f5c'/%3E%3Ctext x='32' y='42' font-family='system-ui,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EFS%3C/text%3E%3C/svg%3E">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://filipesaulo.com.br/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Filipe Saulo, Full Stack Developer (.NET, React, React Native), next to the Family Vault web dashboard and the app's bills screen">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://filipesaulo.com.br/">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f5c'/%3E%3Ctext x='32' y='42' font-family='system-ui,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EFS%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
 <script>
   // Language: saved choice, else browser language (pt* -> pt), else English.
@@ -27,15 +37,13 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top">Filipe Saulo</a>
-    <nav class="links" aria-label="Sections">
+    <nav class="links" aria-label="Sections" data-label-pt="Seções">
       <a href="#family-vault"><span lang="en">Project</span><span lang="pt">Projeto</span></a>
       <a href="#experience"><span lang="en">Experience</span><span lang="pt">Experiência</span></a>
       <a href="#skills">Skills</a>
       <a href="#contact"><span lang="en">Contact</span><span lang="pt">Contato</span></a>
     </nav>
-    <button class="lang-toggle" type="button" id="lang-toggle">
-      <span lang="en" aria-label="Ver em português">PT</span><span lang="pt" aria-label="View in English">EN</span>
-    </button>
+    <button class="lang-toggle" type="button" id="lang-toggle" aria-label="Switch language to Portuguese (PT)">PT</button>
   </div>
 </header>
 
@@ -51,12 +59,12 @@
     </div>
     <p class="role">Full Stack Developer · .NET · React · React Native</p>
     <p class="lead" lang="en">
-      I build APIs in C# / ASP.NET Core, web apps in React and mobile apps in React Native. At work I worked on the
+      I build APIs in C# / ASP.NET Core, web apps in React and mobile apps in React Native. At work, I took part in the
       migration of a production B2B platform from legacy PHP to .NET and React. On my own, I built and shipped
       Family Vault, end to end, with AI features, tests and cloud deploy.
     </p>
     <p class="lead" lang="pt">
-      Construo APIs em C# / ASP.NET Core, aplicações web em React e apps em React Native. No trabalho, trabalhei na
+      Construo APIs em C# / ASP.NET Core, aplicações web em React e apps em React Native. No trabalho, participei da
       migração de uma plataforma B2B em produção do PHP legado para .NET e React. Por conta própria, construí e
       coloquei no ar o Family Vault, de ponta a ponta, com IA, testes e deploy na nuvem.
     </p>
@@ -64,7 +72,7 @@
       <a class="btn primary" href="#family-vault"><span lang="en">See the case study</span><span lang="pt">Ver o estudo de caso</span></a>
       <a class="btn" href="https://github.com/Filipe-Saulo">GitHub</a>
       <a class="btn" href="https://www.linkedin.com/in/filipesaulo/">LinkedIn</a>
-      <a class="btn" href="mailto:filipeunithing@gmail.com">E-mail</a>
+      <a class="btn" href="mailto:filipeunithing@gmail.com"><span lang="en">Email</span><span lang="pt">E-mail</span></a>
     </div>
   </div>
 </section>
@@ -80,12 +88,12 @@
     <p class="impact" lang="en">
       A personal finance system in three parts: a .NET API, an Android app and a web admin panel. AI reads bills
       from Gmail, photos and PDFs and turns speech into transactions, and nothing is saved until the user confirms.
-      Live on Azure, with automated tests, AI evals in CI and deploy on every merge.
+      Live on Azure, with automated tests in CI, AI evals and deploy on every merge.
     </p>
     <p class="impact" lang="pt">
       Um sistema de finanças pessoais em três partes: API .NET, app Android e painel web de administração. A IA lê
       contas do Gmail, de fotos e de PDFs e transforma fala em lançamentos, e nada é gravado sem a confirmação do
-      usuário. No ar na Azure, com testes automatizados, evals da IA no CI e deploy a cada merge.
+      usuário. No ar na Azure, com testes automatizados no CI, evals da IA e deploy a cada merge.
     </p>
 
     <div class="links-row">
@@ -96,9 +104,9 @@
     </div>
     <p class="demo-box">
       <span lang="en"><strong>Read-only demo account:</strong></span><span lang="pt"><strong>Conta demo, só leitura:</strong></span>
-      <code>demo@familyvault.filipesaulo.com.br</code> / <code>Demo@Vault2026</code><br>
-      <span class="muted" lang="en">Runs on a free tier that sleeps when idle, so the first request can take a few seconds.</span>
-      <span class="muted" lang="pt">Roda num servidor gratuito que dorme sem uso, então o primeiro acesso pode levar alguns segundos.</span>
+      <code>demo@<wbr>familyvault.<wbr>filipesaulo.com.br</code> / <code>Demo@Vault2026</code><br>
+      <span class="muted" lang="en">The demo is the web admin panel; the Android app, where the AI features are, is in the video below. It runs on a free tier that sleeps when idle, so the first request can take a few seconds.</span>
+      <span class="muted" lang="pt">A demo é o painel web de administração; o app Android, onde ficam os recursos de IA, está no vídeo abaixo. Ela roda num servidor gratuito que dorme sem uso, então o primeiro acesso pode levar alguns segundos.</span>
     </p>
 
     <!-- Screens -->
@@ -106,23 +114,23 @@
       <h3><span lang="en">Screens</span><span lang="pt">Telas</span></h3>
       <p class="muted shots-note"><span lang="en">Android app (React Native). Tap a screen to enlarge it.</span><span lang="pt">App Android (React Native). Toque numa tela para ampliar.</span></p>
       <div class="shots phone">
-        <figure><a href="assets/screens/app-bill-review.jpg" target="_blank" rel="noopener"><img src="assets/screens/app-bill-review.jpg" width="470" height="916" loading="lazy" alt="Bills screen listing bills read from Gmail, each with amount, due date, suggested category and Approve and Review buttons"></a><figcaption><span lang="en">Bills read from Gmail, waiting for approval</span><span lang="pt">Contas lidas do Gmail, aguardando aprovação</span></figcaption></figure>
-        <figure><a href="assets/screens/app-dashboard.jpg" target="_blank" rel="noopener"><img src="assets/screens/app-dashboard.jpg" width="470" height="916" loading="lazy" alt="Dashboard with income, expenses and balance for the month and a bar for each category"></a><figcaption><span lang="en">Monthly dashboard by category</span><span lang="pt">Dashboard do mês por categoria</span></figcaption></figure>
-        <figure><a href="assets/screens/app-voice.jpg" target="_blank" rel="noopener"><img src="assets/screens/app-voice.jpg" width="470" height="916" loading="lazy" alt="Transactions screen with the voice entry panel listening and showing the transcribed sentence"></a><figcaption><span lang="en">Entry by voice</span><span lang="pt">Lançamento por voz</span></figcaption></figure>
-        <figure><a href="assets/screens/app-ai-review.jpg" target="_blank" rel="noopener"><img src="assets/screens/app-ai-review.jpg" width="470" height="916" loading="lazy" alt="Review entries screen with the entries proposed by the AI and Discard, Edit and Save buttons"></a><figcaption><span lang="en">AI proposals, saved only after review</span><span lang="pt">Propostas da IA, salvas só após revisão</span></figcaption></figure>
-        <figure><a href="assets/screens/app-recurring.jpg" target="_blank" rel="noopener"><img src="assets/screens/app-recurring.jpg" width="470" height="916" loading="lazy" alt="New recurring form with category, type, amount, start date and the repeat rule by fixed day or business day"></a><figcaption><span lang="en">Recurring income and expenses</span><span lang="pt">Receitas e despesas recorrentes</span></figcaption></figure>
+        <figure><a href="assets/screens/app-bill-review.jpg" target="_blank" rel="noopener"><img src="assets/screens/app-bill-review.jpg" width="470" height="916" loading="lazy" alt="Bills screen listing bills read from Gmail, each with amount, due date, suggested category and Approve and Review buttons" data-alt-pt="Tela de contas listando as contas lidas do Gmail, cada uma com valor, vencimento, categoria sugerida e botões de aprovar e revisar"></a><figcaption><span lang="en">Bills read from Gmail, waiting for approval</span><span lang="pt">Contas lidas do Gmail, aguardando aprovação</span></figcaption></figure>
+        <figure><a href="assets/screens/app-dashboard.jpg" target="_blank" rel="noopener"><img src="assets/screens/app-dashboard.jpg" width="470" height="916" loading="lazy" alt="Dashboard with income, expenses and balance for the month and a bar for each category" data-alt-pt="Dashboard com receitas, despesas e saldo do mês e uma barra para cada categoria"></a><figcaption><span lang="en">Monthly dashboard by category</span><span lang="pt">Dashboard do mês por categoria</span></figcaption></figure>
+        <figure><a href="assets/screens/app-voice.jpg" target="_blank" rel="noopener"><img src="assets/screens/app-voice.jpg" width="470" height="916" loading="lazy" alt="Transactions screen with the voice entry panel listening and showing the transcribed sentence" data-alt-pt="Tela de transações com o painel de lançamento por voz ouvindo e mostrando a frase transcrita"></a><figcaption><span lang="en">Voice entry</span><span lang="pt">Lançamento por voz</span></figcaption></figure>
+        <figure><a href="assets/screens/app-ai-review.jpg" target="_blank" rel="noopener"><img src="assets/screens/app-ai-review.jpg" width="470" height="916" loading="lazy" alt="Review entries screen with the entries proposed by the AI and Discard, Edit and Save buttons" data-alt-pt="Tela de revisão com os lançamentos propostos pela IA e botões de descartar, editar e salvar"></a><figcaption><span lang="en">AI proposals, saved only after review</span><span lang="pt">Propostas da IA, salvas só após revisão</span></figcaption></figure>
+        <figure><a href="assets/screens/app-recurring.jpg" target="_blank" rel="noopener"><img src="assets/screens/app-recurring.jpg" width="470" height="916" loading="lazy" alt="New recurring form with category, type, amount, start date and the repeat rule by fixed day or business day" data-alt-pt="Formulário de nova recorrência com categoria, tipo, valor, data de início e a regra de repetição por dia fixo ou dia útil"></a><figcaption><span lang="en">Recurring income and expenses</span><span lang="pt">Receitas e despesas recorrentes</span></figcaption></figure>
       </div>
       <p class="muted shots-note"><span lang="en">Web admin panel (React), with the fictional family of the demo account.</span><span lang="pt">Painel web de administração (React), com a família fictícia da conta demo.</span></p>
       <div class="shots web">
-        <figure><a href="assets/screens/web-dashboard.jpg" target="_blank" rel="noopener"><img src="assets/screens/web-dashboard.jpg" width="1472" height="828" loading="lazy" alt="Web dashboard with income, expenses and balance cards and a table of totals by category"></a><figcaption><span lang="en">Family dashboard</span><span lang="pt">Dashboard da família</span></figcaption></figure>
-        <figure><a href="assets/screens/web-transactions.jpg" target="_blank" rel="noopener"><img src="assets/screens/web-transactions.jpg" width="1472" height="828" loading="lazy" alt="Transactions table with date, description, category, type, amount and Edit and Delete actions"></a><figcaption><span lang="en">Everyone's transactions</span><span lang="pt">Transações de todos</span></figcaption></figure>
-        <figure><a href="assets/screens/web-recurring.jpg" target="_blank" rel="noopener"><img src="assets/screens/web-recurring.jpg" width="1472" height="828" loading="lazy" alt="Recurring transactions table with the day rule, next date and status of each entry"></a><figcaption><span lang="en">Recurring entries of any member</span><span lang="pt">Recorrências de qualquer membro</span></figcaption></figure>
+        <figure><a href="assets/screens/web-dashboard.jpg" target="_blank" rel="noopener"><img src="assets/screens/web-dashboard.jpg" width="1472" height="828" loading="lazy" alt="Web dashboard with income, expenses and balance cards and a table of totals by category" data-alt-pt="Dashboard web com cartões de receitas, despesas e saldo e uma tabela de totais por categoria"></a><figcaption><span lang="en">Family dashboard</span><span lang="pt">Dashboard da família</span></figcaption></figure>
+        <figure><a href="assets/screens/web-transactions.jpg" target="_blank" rel="noopener"><img src="assets/screens/web-transactions.jpg" width="1472" height="828" loading="lazy" alt="Transactions table with date, description, category, type, amount and Edit and Delete actions" data-alt-pt="Tabela de transações com data, descrição, categoria, tipo, valor e ações de editar e excluir"></a><figcaption><span lang="en">Everyone's transactions</span><span lang="pt">Transações de todos</span></figcaption></figure>
+        <figure><a href="assets/screens/web-recurring.jpg" target="_blank" rel="noopener"><img src="assets/screens/web-recurring.jpg" width="1472" height="828" loading="lazy" alt="Recurring transactions table with the day rule, next date and status of each entry" data-alt-pt="Tabela de transações recorrentes com a regra do dia, a próxima data e a situação de cada lançamento"></a><figcaption><span lang="en">Any member's recurring entries</span><span lang="pt">Recorrências de qualquer membro</span></figcaption></figure>
       </div>
     </div>
 
     <figure class="video">
       <div class="player" data-video="demo"><span lang="en">Demo video coming soon</span><span lang="pt">Vídeo de demonstração em breve</span></div>
-      <figcaption><span lang="en">8-minute walkthrough: for the Android app and then the web admin panel, a use case diagram, a sequence diagram and the screen recording (Gmail and photo bill import with Claude, approval, voice entries, recurring, MCP; sign-in, session refresh and the read-only demo account), with captions on how each part works inside. Waits are sped up and marked on screen.</span><span lang="pt">Walkthrough de 8 minutos: para o app Android e depois para o painel web, um diagrama de casos de uso, um de sequência e a gravação da tela (importação de contas do Gmail e por foto com o Claude, aprovação, lançamentos por voz, recorrência, MCP; login, renovação da sessão e a conta demo só leitura), com legendas explicando como cada parte funciona por dentro. As esperas estão aceleradas e marcadas na tela.</span></figcaption>
+      <figcaption><span lang="en">8-minute walkthrough of the Android app, then the web admin panel. Each has a use case diagram, a sequence diagram and the screen recording, with captions on how it works inside.<br>App: Gmail and photo bill import with Claude, approval, voice entries, recurring, MCP.<br>Web: sign-in, session refresh and the read-only demo account.<br>Waits are sped up and marked on screen.</span><span lang="pt">Walkthrough de 8 minutos do app Android e depois do painel web. Cada um tem um diagrama de casos de uso, um de sequência e a gravação da tela, com legendas explicando como funciona por dentro.<br>App: importação de contas do Gmail e por foto com o Claude, aprovação, lançamentos por voz, recorrência, MCP.<br>Web: login, renovação da sessão e a conta demo só leitura.<br>As esperas estão aceleradas e marcadas na tela.</span></figcaption>
     </figure>
 
 
@@ -130,16 +138,26 @@
     <div class="block">
       <h3><span lang="en">The problem and my role</span><span lang="pt">O problema e o meu papel</span></h3>
       <p lang="en">
-        Bills arrive by e-mail as PDFs (some password-protected), the same bill is often sent twice, and typing every
+        Bills arrive by email as PDFs (some password-protected), the same bill is often sent twice, and typing every
         expense by hand is the step people give up on. Family Vault reads the bill, suggests the category and leaves
         the final decision to the user. I designed and built all three repositories alone: the contracts, the
         database, the AI integration, the tests, the cloud setup and the CI/CD pipelines.
+      </p>
+      <p lang="en">
+        The API and the web panel started in January 2026 and the Android app in August 2026. Bill reading with AI,
+        the Gmail import and the MCP server came in November 2026, the deploy to Azure and the demo account at the
+        end of that month, and voice entry in December 2026.
       </p>
       <p lang="pt">
         As contas chegam por e-mail em PDF (algumas com senha), o mesmo boleto costuma vir duas vezes, e digitar cada
         gasto à mão é onde as pessoas desistem. O Family Vault lê a conta, sugere a categoria e deixa a decisão final
         com o usuário. Desenhei e construí sozinho os três repositórios: contratos, banco, integração com a IA,
         testes, nuvem e pipelines de CI/CD.
+      </p>
+      <p lang="pt">
+        A API e o painel web começaram em janeiro de 2026 e o app Android em agosto de 2026. A leitura de contas com
+        IA, a importação do Gmail e o servidor MCP vieram em novembro de 2026, o deploy na Azure e a conta demo no
+        fim desse mês, e o cadastro por voz em dezembro de 2026.
       </p>
     </div>
 
@@ -148,16 +166,16 @@
       <h3><span lang="en">Architecture</span><span lang="pt">Arquitetura</span></h3>
       <div class="carousel" data-carousel>
         <div class="track" tabindex="0">
-          <figure><a href="assets/diagrams/overview.svg" target="_blank" rel="noopener"><img src="assets/diagrams/overview.svg" width="1920" height="1080" alt="Android app, web panel and MCP clients call the .NET API on Azure Container Apps, which uses Azure SQL, Claude, the Gmail API and e-mail/SMS providers. GitHub Actions tests and deploys on every merge."></a><figcaption><span lang="en">System overview: three clients, one API and the external services</span><span lang="pt">Visão geral: três clientes, uma API e os serviços externos</span></figcaption></figure>
-          <figure><a href="assets/diagrams/app-use-cases.svg" target="_blank" rel="noopener"><img src="assets/diagrams/app-use-cases.svg" width="1920" height="1080" loading="lazy" alt="Use case diagram of the Android app: a family member signs in with Google, imports bills from Gmail, photographs or uploads a bill, reviews and approves bills, adds entries by voice, manages recurring entries, sees the dashboard and lets an AI assistant read the data through MCP."></a><figcaption><span lang="en">Android app: use cases</span><span lang="pt">App Android: casos de uso</span></figcaption></figure>
-          <figure><a href="assets/diagrams/app-sequence.svg" target="_blank" rel="noopener"><img src="assets/diagrams/app-sequence.svg" width="1920" height="1080" loading="lazy" alt="Sequence diagram of the bill import in 17 steps between the app, the API, Azure SQL, the background worker, Gmail and Claude: the scan is queued in the database, the worker reads each PDF with Claude, checks duplicates and saves the bill for review, and approving creates the expense in one transaction."></a><figcaption><span lang="en">Android app: bill import from Gmail, step by step</span><span lang="pt">App Android: importação de contas do Gmail, passo a passo</span></figcaption></figure>
-          <figure><a href="assets/diagrams/web-use-cases.svg" target="_blank" rel="noopener"><img src="assets/diagrams/web-use-cases.svg" width="1920" height="1080" loading="lazy" alt="Use case diagram of the web admin panel: an administrator signs in, sees the family dashboard, manages everyone's transactions and recurring entries, users and roles, passwords and global categories."></a><figcaption><span lang="en">Web admin panel: use cases</span><span lang="pt">Painel web: casos de uso</span></figcaption></figure>
-          <figure><a href="assets/diagrams/web-sequence.svg" target="_blank" rel="noopener"><img src="assets/diagrams/web-sequence.svg" width="1920" height="1080" loading="lazy" alt="Sequence diagram of the web panel between the panel, nginx, the API and Azure SQL: sign-in, loading data with the access token, silent session refresh when it expires and the 403 answer to writes from the demo account."></a><figcaption><span lang="en">Web admin panel: sign-in, session refresh and the demo account 403</span><span lang="pt">Painel web: login, renovação da sessão e o 403 da conta demo</span></figcaption></figure>
+          <figure><a href="assets/diagrams/overview.svg" target="_blank" rel="noopener"><img src="assets/diagrams/overview.svg" width="1920" height="1080" alt="Android app, web panel and MCP clients call the .NET API on Azure Container Apps, which uses Azure SQL, Claude, the Gmail API and e-mail/SMS providers. GitHub Actions tests and deploys on every merge." data-alt-pt="App Android, painel web e clientes MCP chamam a API .NET no Azure Container Apps, que usa Azure SQL, Claude, a API do Gmail e provedores de e-mail/SMS. O GitHub Actions testa e faz o deploy a cada merge."></a><figcaption><span lang="en">System overview: three clients, one API and the external services</span><span lang="pt">Visão geral: três clientes, uma API e os serviços externos</span></figcaption></figure>
+          <figure><a href="assets/diagrams/app-use-cases.svg" target="_blank" rel="noopener"><img src="assets/diagrams/app-use-cases.svg" width="1920" height="1080" loading="lazy" alt="Use case diagram of the Android app: a family member signs in with Google, imports bills from Gmail, photographs or uploads a bill, reviews and approves bills, adds entries by voice, manages recurring entries, sees the dashboard and lets an AI assistant read the data through MCP." data-alt-pt="Diagrama de casos de uso do app Android: um membro da família entra com o Google, importa contas do Gmail, fotografa ou envia uma conta, revisa e aprova contas, lança por voz, gerencia recorrências, vê o dashboard e deixa um assistente de IA ler os dados pelo MCP."></a><figcaption><span lang="en">Android app: use cases</span><span lang="pt">App Android: casos de uso</span></figcaption></figure>
+          <figure><a href="assets/diagrams/app-sequence.svg" target="_blank" rel="noopener"><img src="assets/diagrams/app-sequence.svg" width="1920" height="1080" loading="lazy" alt="Sequence diagram of the bill import in 17 steps between the app, the API, Azure SQL, the background worker, Gmail and Claude: the scan is queued in the database, the worker reads each PDF with Claude, checks duplicates and saves the bill for review, and approving creates the expense in one transaction." data-alt-pt="Diagrama de sequência da importação de contas em 17 passos entre o app, a API, o Azure SQL, o worker em segundo plano, o Gmail e o Claude: a varredura entra na fila no banco, o worker lê cada PDF com o Claude, confere duplicatas e salva a conta para revisão, e aprovar cria a despesa em uma transação."></a><figcaption><span lang="en">Android app: bill import from Gmail, step by step</span><span lang="pt">App Android: importação de contas do Gmail, passo a passo</span></figcaption></figure>
+          <figure><a href="assets/diagrams/web-use-cases.svg" target="_blank" rel="noopener"><img src="assets/diagrams/web-use-cases.svg" width="1920" height="1080" loading="lazy" alt="Use case diagram of the web admin panel: an administrator signs in, sees the family dashboard, manages everyone's transactions and recurring entries, users and roles, passwords and global categories." data-alt-pt="Diagrama de casos de uso do painel web: um administrador entra, vê o dashboard da família, gerencia as transações e recorrências de todos, usuários e papéis, senhas e categorias globais."></a><figcaption><span lang="en">Web admin panel: use cases</span><span lang="pt">Painel web: casos de uso</span></figcaption></figure>
+          <figure><a href="assets/diagrams/web-sequence.svg" target="_blank" rel="noopener"><img src="assets/diagrams/web-sequence.svg" width="1920" height="1080" loading="lazy" alt="Sequence diagram of the web panel between the panel, nginx, the API and Azure SQL: sign-in, loading data with the access token, silent session refresh when it expires and the 403 response to writes from the demo account." data-alt-pt="Diagrama de sequência do painel web entre o painel, o nginx, a API e o Azure SQL: login, carga dos dados com o access token, renovação silenciosa da sessão quando ele expira e a resposta 403 às gravações da conta demo."></a><figcaption><span lang="en">Web admin panel: sign-in, session refresh and the demo account 403</span><span lang="pt">Painel web: login, renovação da sessão e o 403 da conta demo</span></figcaption></figure>
         </div>
         <div class="carousel-nav">
-          <button type="button" class="prev" aria-label="Previous diagram">←</button>
+          <button type="button" class="prev" aria-label="Previous diagram" data-label-pt="Diagrama anterior">←</button>
           <span class="count" aria-live="polite">1 / 5</span>
-          <button type="button" class="next" aria-label="Next diagram">→</button>
+          <button type="button" class="next" aria-label="Next diagram" data-label-pt="Próximo diagrama">→</button>
           <span class="muted hint"><span lang="en">Tap a diagram to enlarge it, tap again to zoom</span><span lang="pt">Toque no diagrama para ampliar; toque de novo para dar zoom</span></span>
         </div>
       </div>
@@ -171,14 +189,14 @@
           <h3><span lang="en">AI with a human in the loop</span><span lang="pt">IA com confirmação humana</span></h3>
           <ul lang="en">
             <li>Bills read from Gmail, photos or PDFs by Claude; every one goes to "To review" first</li>
-            <li>Password-protected PDFs: enter the password or just the amount; falls back to the e-mail body</li>
-            <li>Duplicate bills (re-sent e-mails, second copies) are flagged, never dropped</li>
+            <li>Password-protected PDFs: the email body is tried first; only then the app asks for the password or just the amount</li>
+            <li>Duplicate bills (re-sent emails, second copies) are flagged, never dropped</li>
             <li>Voice entry: speech becomes transaction cards to confirm</li>
             <li>Read-only MCP server so an AI client can query your own finances</li>
           </ul>
           <ul lang="pt">
             <li>Contas lidas do Gmail, de fotos ou de PDFs pelo Claude; todas passam antes por "Para revisar"</li>
-            <li>PDF com senha: informar a senha ou só o valor; tenta antes o corpo do e-mail</li>
+            <li>PDF com senha: o corpo do e-mail é tentado antes; só então o app pede a senha ou só o valor</li>
             <li>Contas duplicadas (reenvio, segunda via) são marcadas, nunca descartadas</li>
             <li>Cadastro por voz: a fala vira cartões de lançamento para confirmar</li>
             <li>Servidor MCP só leitura para um cliente de IA consultar as próprias finanças</li>
@@ -219,15 +237,15 @@
         <div class="card">
           <h3><span lang="en">Quality</span><span lang="pt">Qualidade</span></h3>
           <ul lang="en">
-            <li>API: 780 unit tests and 427 integration tests through the real HTTP pipeline</li>
-            <li>AI evals in CI, including prompt-injection cases in bill content</li>
+            <li>API: 780 unit tests and 427 integration tests through the real HTTP pipeline, with 91.1% line coverage</li>
+            <li>AI evals: 41 fictional cases, including prompt-injection attempts in bill content, run on demand in GitHub Actions</li>
             <li>Web: 140 Vitest tests · App: 160 Jest tests</li>
             <li>Docker image smoke-tested against a throwaway SQL Server in CI</li>
             <li>App and panel in English and Portuguese; currency per user</li>
           </ul>
           <ul lang="pt">
-            <li>API: 780 testes unitários e 427 de integração pelo pipeline HTTP real</li>
-            <li>Evals da IA no CI, com casos de prompt injection no conteúdo das contas</li>
+            <li>API: 780 testes unitários e 427 de integração pelo pipeline HTTP real, com 91,1% de cobertura de linhas</li>
+            <li>Evals da IA: 41 casos fictícios, com tentativas de prompt injection no conteúdo das contas, rodados sob demanda no GitHub Actions</li>
             <li>Web: 140 testes no Vitest · App: 160 testes no Jest</li>
             <li>Imagem Docker testada no CI contra um SQL Server descartável</li>
             <li>App e painel em inglês e português; moeda por usuário</li>
@@ -241,17 +259,34 @@
       <h3><span lang="en">Decisions and trade-offs</span><span lang="pt">Decisões e trocas</span></h3>
       <ul class="decisions" lang="en">
         <li><strong>AI never writes on its own.</strong> Extraction only proposes; confirming creates the expense on the due date. Slower than auto-import, but a wrong amount never reaches the books.</li>
-        <li><strong>Scale to zero instead of an always-on VM.</strong> A visitor can try it any time at close to zero cost; the price is a cold start of a few seconds, which the login screen tells the user about.</li>
-        <li><strong>The database is the job queue, and the worker lives inside the API.</strong> Each bill is claimed with a conditional UPDATE and retried up to 3 times, with no broker to run or pay for; the catch is that it only processes while the API is awake. With real users it would become a scheduled job, then a message queue fed by Gmail push notifications (<a href="https://github.com/Filipe-Saulo/Family-Vault-Api#known-trade-offs">known trade-offs</a>).</li>
+        <li><strong>Scale to zero instead of an always-on VM.</strong> A visitor can try it any time at close to zero cost, where keeping the container always on would cost roughly US$ 10-15/month; the price is a cold start of a few seconds, which the login screen tells the user about.</li>
+        <li><strong>The database is the job queue, and the worker lives inside the API.</strong> Each bill is claimed with a conditional UPDATE and retried up to 3 times, with no broker to run or pay for; the catch is that it only processes while the API is awake (<a href="https://github.com/Filipe-Saulo/Family-Vault-Api#known-trade-offs">known trade-offs</a>).</li>
         <li><strong>Separate login and refresh routes per client.</strong> The web panel keeps the refresh token in an HttpOnly cookie and the app in the OS keystore, instead of the API guessing who is calling.</li>
-        <li><strong>A demo account instead of an APK or a store listing.</strong> Recruiters see the real system without installing anything, and the demo cannot touch real data.</li>
+        <li><strong>A demo account instead of an APK or a store listing.</strong> Recruiters open the real web panel without installing anything and see the Android app in the video, and the demo cannot touch real data.</li>
       </ul>
       <ul class="decisions" lang="pt">
         <li><strong>A IA nunca grava sozinha.</strong> A extração só propõe; confirmar cria a despesa na data de vencimento. É mais lento que importar direto, mas um valor errado nunca entra nas contas.</li>
-        <li><strong>Escalar a zero em vez de uma VM sempre ligada.</strong> O visitante testa a qualquer hora com custo perto de zero; o preço é uma partida a frio de alguns segundos, que a tela de login avisa.</li>
-        <li><strong>O banco é a fila de trabalho, e o worker roda dentro da API.</strong> Cada conta é reservada com um UPDATE condicional e tentada até 3 vezes, sem broker para manter ou pagar; o preço é que ele só processa com a API acordada. Com usuários reais, viraria um job agendado e depois uma fila de mensagens alimentada pelo push do Gmail (<a href="https://github.com/Filipe-Saulo/Family-Vault-Api#known-trade-offs">trocas conhecidas</a>).</li>
+        <li><strong>Escalar a zero em vez de uma VM sempre ligada.</strong> O visitante testa a qualquer hora com custo perto de zero, quando manter o container sempre ligado custaria cerca de US$ 10-15/mês; o preço é uma partida a frio de alguns segundos, que a tela de login avisa.</li>
+        <li><strong>O banco é a fila de trabalho, e o worker roda dentro da API.</strong> Cada conta é reservada com um UPDATE condicional e tentada até 3 vezes, sem broker para manter ou pagar; o preço é que ele só processa com a API acordada (<a href="https://github.com/Filipe-Saulo/Family-Vault-Api#known-trade-offs">trocas conhecidas</a>).</li>
         <li><strong>Rotas de login e refresh próprias de cada cliente.</strong> O painel guarda o refresh num cookie HttpOnly e o app no cofre do sistema, em vez de a API adivinhar quem está chamando.</li>
-        <li><strong>Conta demo em vez de APK ou loja.</strong> O recrutador vê o sistema real sem instalar nada, e a demo não alcança dados reais.</li>
+        <li><strong>Conta demo em vez de APK ou loja.</strong> O recrutador abre o painel web real sem instalar nada e vê o app Android no vídeo, e a demo não alcança dados reais.</li>
+      </ul>
+    </div>
+
+    <!-- What I would do differently -->
+    <div class="block">
+      <h3><span lang="en">What I would do differently in production</span><span lang="pt">O que eu faria diferente em produção</span></h3>
+      <ul class="decisions" lang="en">
+        <li><strong>Take the worker out of the API.</strong> The same code would run as a scheduled Container Apps Job on a provisioned database, and later behind a message queue (Service Bus, scaled 0 to N by KEDA) fed by Gmail push notifications instead of polling.</li>
+        <li><strong>Claim the Gmail scan like the documents.</strong> Today the scan is picked with a plain read, which is safe only because the API runs with a maximum of 1 replica; scaling out would need the same conditional claim there.</li>
+        <li><strong>Push instead of client polling.</strong> The app polls the scan every 3 s for at most 2 minutes; at scale, push (FCM) or server-sent events would replace it.</li>
+        <li><strong>No cold start.</strong> A minimum of 1 replica removes it, at the always-on cost mentioned above.</li>
+      </ul>
+      <ul class="decisions" lang="pt">
+        <li><strong>Tirar o worker de dentro da API.</strong> O mesmo código rodaria como um job agendado do Container Apps num banco provisionado e, depois, atrás de uma fila de mensagens (Service Bus, escalada de 0 a N pelo KEDA) alimentada pelo push do Gmail em vez de polling.</li>
+        <li><strong>Reservar a varredura do Gmail como os documentos.</strong> Hoje a varredura é escolhida com uma leitura simples, o que só é seguro porque a API roda com no máximo 1 réplica; escalar exigiria ali a mesma reserva condicional.</li>
+        <li><strong>Push em vez de polling nos clientes.</strong> O app consulta a varredura a cada 3 s por no máximo 2 minutos; em escala, push (FCM) ou server-sent events entrariam no lugar.</li>
+        <li><strong>Sem partida a frio.</strong> Um mínimo de 1 réplica acaba com ela, pelo custo do container sempre ligado citado acima.</li>
       </ul>
     </div>
 
@@ -259,7 +294,7 @@
       <h3>Stack</h3>
       <ul class="chips">
         <li>C#</li><li>.NET</li><li>ASP.NET Core</li><li>EF Core</li><li>ASP.NET Identity</li><li>SQL Server / Azure SQL</li>
-        <li>xUnit</li><li>React 19</li><li>TypeScript</li><li>Vite</li><li>TanStack Query</li><li>Zod</li><li>Tailwind</li>
+        <li>xUnit</li><li>React</li><li>TypeScript</li><li>Vite</li><li>TanStack Query</li><li>Zod</li><li>Tailwind</li>
         <li>React Native</li><li>Expo</li><li>Zustand</li><li>Claude API</li><li>MCP</li><li>Docker</li>
         <li>GitHub Actions</li><li>Azure Container Apps</li>
       </ul>
@@ -312,21 +347,24 @@
       </div>
     </div>
 
-    <div class="job">
-      <div class="when"><span lang="en">Education</span><span lang="pt">Formação</span></div>
-      <div>
-        <ul lang="en">
-          <li>Associate degree (Tecnólogo) in Systems Analysis and Development · UniOpet (2023–2025)</li>
-          <li>Software Design and Architecture Specialization · University of Alberta, Coursera (in progress)</li>
-          <li>Portuguese (native) · English (B2)</li>
-        </ul>
-        <ul lang="pt">
-          <li>Tecnólogo em Análise e Desenvolvimento de Sistemas · UniOpet (2023–2025)</li>
-          <li>Software Design and Architecture Specialization · University of Alberta, Coursera (em andamento)</li>
-          <li>Português (nativo) · Inglês (B2)</li>
-        </ul>
-      </div>
-    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="education">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="en">Education</span><span lang="pt">Formação</span></p>
+    <h2><span lang="en">Education and languages</span><span lang="pt">Formação e idiomas</span></h2>
+    <ul class="edu" lang="en">
+      <li>Associate degree (Tecnólogo) in Systems Analysis and Development · UniOpet (2023–2025)</li>
+      <li>Software Design and Architecture Specialization · University of Alberta, Coursera (in progress)</li>
+      <li>Portuguese (native) · English (B2)</li>
+    </ul>
+    <ul class="edu" lang="pt">
+      <li>Tecnólogo em Análise e Desenvolvimento de Sistemas · UniOpet (2023–2025)</li>
+      <li>Software Design and Architecture Specialization · University of Alberta, Coursera (em andamento)</li>
+      <li>Português (nativo) · Inglês (B2)</li>
+    </ul>
   </div>
 </section>
 
@@ -371,11 +409,41 @@
 </footer>
 
 <script>
-  // Language toggle
-  document.getElementById("lang-toggle").addEventListener("click", function () {
+  // Language toggle. Text is switched by CSS; title, description, alt texts and aria-labels are switched here
+  // (the English value is in the markup, the Portuguese one in data-alt-pt / data-label-pt).
+  var LANG = {
+    en: {
+      title: document.title,
+      description: document.querySelector('meta[name="description"]').content,
+      toggle: "PT", toggleLabel: "Switch language to Portuguese (PT)"
+    },
+    pt: {
+      title: "Filipe Saulo · Desenvolvedor Full Stack (.NET, React, React Native)",
+      description: "Desenvolvedor Full Stack (.NET, React, React Native) em Curitiba, Brasil. Portfólio com o estudo de caso do Family Vault: API .NET, app React Native e painel de administração em React, no ar na Azure.",
+      toggle: "EN", toggleLabel: "Mudar idioma para inglês (EN)"
+    }
+  };
+  var langToggle = document.getElementById("lang-toggle");
+  function applyLang(lang) {
+    var t = LANG[lang];
+    document.documentElement.dataset.lang = lang;
+    document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+    document.title = t.title;
+    document.querySelector('meta[name="description"]').content = t.description;
+    langToggle.textContent = t.toggle;
+    langToggle.setAttribute("aria-label", t.toggleLabel);
+    document.querySelectorAll("[data-alt-pt]").forEach(function (el) {
+      if (!el.dataset.altEn) el.dataset.altEn = el.alt;
+      el.alt = lang === "pt" ? el.dataset.altPt : el.dataset.altEn;
+    });
+    document.querySelectorAll("[data-label-pt]").forEach(function (el) {
+      if (!el.dataset.labelEn) el.dataset.labelEn = el.getAttribute("aria-label");
+      el.setAttribute("aria-label", lang === "pt" ? el.dataset.labelPt : el.dataset.labelEn);
+    });
+  }
+  langToggle.addEventListener("click", function () {
     var next = document.documentElement.dataset.lang === "pt" ? "en" : "pt";
-    document.documentElement.dataset.lang = next;
-    document.documentElement.lang = next === "pt" ? "pt-BR" : "en";
+    applyLang(next);
     localStorage.setItem("lang", next);
   });
 
@@ -386,11 +454,11 @@
     var id = VIDEOS[el.dataset.video];
     if (!id) return;
     el.className = "player ready";
-    el.innerHTML = '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy">' +
-      '<button class="play" type="button" aria-label="Play video"></button>';
+    el.innerHTML = '<img src="assets/video-cover.jpg" alt="" width="1280" height="720" loading="lazy">' +
+      '<button class="play" type="button" aria-label="Play video" data-label-pt="Reproduzir vídeo"></button>';
     el.addEventListener("click", function () {
       el.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id +
-        '?autoplay=1&rel=0" title="Family Vault demo" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+        '?autoplay=1&rel=0" title="' + (document.documentElement.dataset.lang === "pt" ? "Demonstração do Family Vault" : "Family Vault demo") + '" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
     }, { once: true });
   });
   // Diagram carousel
@@ -408,6 +476,7 @@
     var lb = document.createElement("div");
     lb.className = "lightbox"; lb.hidden = true;
     lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true");
+    lb.setAttribute("aria-label", "Image viewer"); lb.dataset.labelPt = "Visualizador de imagem";
     lb.innerHTML = '<div class="lb-bar"><p class="lb-cap"></p>' +
       '<button type="button" class="lb-close"><span lang="en">✕ Close</span><span lang="pt">✕ Fechar</span></button></div>' +
       '<div class="lb-stage"><img alt=""></div>';
@@ -444,8 +513,16 @@
       else if (full > img.clientWidth + 40) { lb.classList.add("zoom"); img.style.width = full + "px"; }
     });
     window.addEventListener("popstate", hide);
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+    document.addEventListener("keydown", function (e) {
+      if (lb.hidden) return;
+      if (e.key === "Escape") close();
+      // Focus stays inside the viewer while it is open: the close button is its only control
+      if (e.key === "Tab") { e.preventDefault(); btn.focus(); }
+    });
   })();
+
+  // Runs last, so it also reaches the play button and the viewer created above
+  applyLang(document.documentElement.dataset.lang);
 </script>
 </body>
 </html>

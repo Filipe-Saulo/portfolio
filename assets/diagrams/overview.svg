@@ -29,5 +29,5 @@
           <rect class="box" x="680" y="218" width="200" height="46" rx="10"/>
           <text x="696" y="246">E-mail / SMS codes</text>
 
-          <text class="small" x="20" y="305">GitHub Actions: unit + integration tests, AI evals → Docker image on GHCR → deploy to Azure via OIDC on every merge to main</text>
+          <text class="small" x="20" y="305">GitHub Actions: unit + integration tests → Docker image on GHCR → deploy to Azure via OIDC on every merge to main</text>
         </svg>

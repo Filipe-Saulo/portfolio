@@ -128,7 +128,7 @@ h3 { font-size: 19px; }
 .demo-box {
   background: var(--accent-soft); border-radius: var(--radius); padding: 14px 18px; font-size: 15px; margin-top: 16px;
 }
-.demo-box code { font-size: 14px; word-break: break-all; }
+.demo-box code { font-size: 14px; overflow-wrap: anywhere; }
 
 .block { margin-top: 48px; }
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 18px; }
@@ -161,6 +161,10 @@ h3 { font-size: 19px; }
 .job ul { margin: 8px 0 0; padding-left: 18px; }
 .job li { margin: 6px 0; }
 .job .chips { margin-top: 10px; }
+
+/* Education */
+.edu { margin: 12px 0 0; padding-left: 18px; }
+.edu li { margin: 6px 0; }
 
 /* Skills */
 .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 18px; }
