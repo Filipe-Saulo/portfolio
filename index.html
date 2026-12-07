@@ -52,12 +52,12 @@
 <!-- Hero -->
 <section class="hero" id="top">
   <div class="wrap">
-    <p class="eyebrow">Curitiba, Brazil · <span lang="en">open to remote</span><span lang="pt">aberto a remoto</span></p>
+    <p class="eyebrow"><span lang="en">Curitiba, Brazil</span><span lang="pt">Curitiba, Brasil</span> · <span lang="en">open to remote</span><span lang="pt">aberto a remoto</span></p>
     <div class="hero-id">
       <img class="avatar" src="assets/filipe.jpg" alt="Filipe Saulo" width="96" height="96">
       <h1>Filipe Saulo</h1>
     </div>
-    <p class="role">Full Stack Developer · .NET · React · React Native</p>
+    <p class="role"><span lang="en">Full Stack Developer</span><span lang="pt">Desenvolvedor Full Stack</span> · .NET · React · React Native</p>
     <p class="lead" lang="en">
       I build APIs in C# / ASP.NET Core, web apps in React and mobile apps in React Native. At work, I took part in the
       migration of a production B2B platform from legacy PHP to .NET and React. On my own, I built and shipped
@@ -88,12 +88,12 @@
     <p class="impact" lang="en">
       A personal finance system in three parts: a .NET API, an Android app and a web admin panel. AI reads bills
       from Gmail, photos and PDFs and turns speech into transactions, and nothing is saved until the user confirms.
-      Live on Azure, with automated tests in CI, AI evals and deploy on every merge.
+      Live on Azure, with automated tests in CI and deploy on every merge, and AI evals run on demand.
     </p>
     <p class="impact" lang="pt">
       Um sistema de finanças pessoais em três partes: API .NET, app Android e painel web de administração. A IA lê
       contas do Gmail, de fotos e de PDFs e transforma fala em lançamentos, e nada é gravado sem a confirmação do
-      usuário. No ar na Azure, com testes automatizados no CI, evals da IA e deploy a cada merge.
+      usuário. No ar na Azure, com testes automatizados no CI e deploy a cada merge, e evals da IA rodados sob demanda.
     </p>
 
     <div class="links-row">
@@ -105,8 +105,8 @@
     <p class="demo-box">
       <span lang="en"><strong>Read-only demo account:</strong></span><span lang="pt"><strong>Conta demo, só leitura:</strong></span>
       <code>demo@<wbr>familyvault.<wbr>filipesaulo.com.br</code> / <code>Demo@Vault2026</code><br>
-      <span class="muted" lang="en">The demo is the web admin panel; the Android app, where the AI features are, is in the video below. It runs on a free tier that sleeps when idle, so the first request can take a few seconds.</span>
-      <span class="muted" lang="pt">A demo é o painel web de administração; o app Android, onde ficam os recursos de IA, está no vídeo abaixo. Ela roda num servidor gratuito que dorme sem uso, então o primeiro acesso pode levar alguns segundos.</span>
+      <span class="muted" lang="en">The demo is the web admin panel; the Android app, where the AI features are, is in the video below. It runs on a free tier that sleeps when idle, so the first request after a quiet period can take a minute or more.</span>
+      <span class="muted" lang="pt">A demo é o painel web de administração; o app Android, onde ficam os recursos de IA, está no vídeo abaixo. Ela roda num servidor gratuito que dorme sem uso, então o primeiro acesso depois de um tempo parado pode levar um minuto ou mais.</span>
     </p>
 
     <!-- Screens -->
@@ -189,14 +189,14 @@
           <h3><span lang="en">AI with a human in the loop</span><span lang="pt">IA com confirmação humana</span></h3>
           <ul lang="en">
             <li>Bills read from Gmail, photos or PDFs by Claude; every one goes to "To review" first</li>
-            <li>Password-protected PDFs: the email body is tried first; only then the app asks for the password or just the amount</li>
+            <li>Password-protected PDFs: the sender's saved password and the email body are tried first; only then the app asks for the password or just the amount</li>
             <li>Duplicate bills (re-sent emails, second copies) are flagged, never dropped</li>
             <li>Voice entry: speech becomes transaction cards to confirm</li>
             <li>Read-only MCP server so an AI client can query your own finances</li>
           </ul>
           <ul lang="pt">
             <li>Contas lidas do Gmail, de fotos ou de PDFs pelo Claude; todas passam antes por "Para revisar"</li>
-            <li>PDF com senha: o corpo do e-mail é tentado antes; só então o app pede a senha ou só o valor</li>
+            <li>PDF com senha: a senha salva do remetente e o corpo do e-mail são tentados antes; só então o app pede a senha ou só o valor</li>
             <li>Contas duplicadas (reenvio, segunda via) são marcadas, nunca descartadas</li>
             <li>Cadastro por voz: a fala vira cartões de lançamento para confirmar</li>
             <li>Servidor MCP só leitura para um cliente de IA consultar as próprias finanças</li>
@@ -238,14 +238,14 @@
           <h3><span lang="en">Quality</span><span lang="pt">Qualidade</span></h3>
           <ul lang="en">
             <li>API: 780 unit tests and 427 integration tests through the real HTTP pipeline, with 91.1% line coverage</li>
-            <li>AI evals: 41 fictional cases, including prompt-injection attempts in bill content, run on demand in GitHub Actions</li>
+            <li>AI evals: 31 fictional cases, including prompt-injection attempts in bill content, run on demand</li>
             <li>Web: 140 Vitest tests · App: 160 Jest tests</li>
             <li>Docker image smoke-tested against a throwaway SQL Server in CI</li>
             <li>App and panel in English and Portuguese; currency per user</li>
           </ul>
           <ul lang="pt">
             <li>API: 780 testes unitários e 427 de integração pelo pipeline HTTP real, com 91,1% de cobertura de linhas</li>
-            <li>Evals da IA: 41 casos fictícios, com tentativas de prompt injection no conteúdo das contas, rodados sob demanda no GitHub Actions</li>
+            <li>Evals da IA: 31 casos fictícios, com tentativas de prompt injection no conteúdo das contas, rodados sob demanda</li>
             <li>Web: 140 testes no Vitest · App: 160 testes no Jest</li>
             <li>Imagem Docker testada no CI contra um SQL Server descartável</li>
             <li>App e painel em inglês e português; moeda por usuário</li>
@@ -259,14 +259,14 @@
       <h3><span lang="en">Decisions and trade-offs</span><span lang="pt">Decisões e trocas</span></h3>
       <ul class="decisions" lang="en">
         <li><strong>AI never writes on its own.</strong> Extraction only proposes; confirming creates the expense on the due date. Slower than auto-import, but a wrong amount never reaches the books.</li>
-        <li><strong>Scale to zero instead of an always-on VM.</strong> A visitor can try it any time at close to zero cost, where keeping the container always on would cost roughly US$ 10-15/month; the price is a cold start of a few seconds, which the login screen tells the user about.</li>
+        <li><strong>Scale to zero instead of an always-on VM.</strong> A visitor can try it any time at close to zero cost, where keeping the container always on would cost roughly US$ 10-15/month; the price is a cold start that can take a minute or more, which the login screen tells the user about.</li>
         <li><strong>The database is the job queue, and the worker lives inside the API.</strong> Each bill is claimed with a conditional UPDATE and retried up to 3 times, with no broker to run or pay for; the catch is that it only processes while the API is awake (<a href="https://github.com/Filipe-Saulo/Family-Vault-Api#known-trade-offs">known trade-offs</a>).</li>
         <li><strong>Separate login and refresh routes per client.</strong> The web panel keeps the refresh token in an HttpOnly cookie and the app in the OS keystore, instead of the API guessing who is calling.</li>
         <li><strong>A demo account instead of an APK or a store listing.</strong> Recruiters open the real web panel without installing anything and see the Android app in the video, and the demo cannot touch real data.</li>
       </ul>
       <ul class="decisions" lang="pt">
         <li><strong>A IA nunca grava sozinha.</strong> A extração só propõe; confirmar cria a despesa na data de vencimento. É mais lento que importar direto, mas um valor errado nunca entra nas contas.</li>
-        <li><strong>Escalar a zero em vez de uma VM sempre ligada.</strong> O visitante testa a qualquer hora com custo perto de zero, quando manter o container sempre ligado custaria cerca de US$ 10-15/mês; o preço é uma partida a frio de alguns segundos, que a tela de login avisa.</li>
+        <li><strong>Escalar a zero em vez de uma VM sempre ligada.</strong> O visitante testa a qualquer hora com custo perto de zero, quando manter o container sempre ligado custaria cerca de US$ 10-15/mês; o preço é uma partida a frio que pode levar um minuto ou mais, que a tela de login avisa.</li>
         <li><strong>O banco é a fila de trabalho, e o worker roda dentro da API.</strong> Cada conta é reservada com um UPDATE condicional e tentada até 3 vezes, sem broker para manter ou pagar; o preço é que ele só processa com a API acordada (<a href="https://github.com/Filipe-Saulo/Family-Vault-Api#known-trade-offs">trocas conhecidas</a>).</li>
         <li><strong>Rotas de login e refresh próprias de cada cliente.</strong> O painel guarda o refresh num cookie HttpOnly e o app no cofre do sistema, em vez de a API adivinhar quem está chamando.</li>
         <li><strong>Conta demo em vez de APK ou loja.</strong> O recrutador abre o painel web real sem instalar nada e vê o app Android no vídeo, e a demo não alcança dados reais.</li>
