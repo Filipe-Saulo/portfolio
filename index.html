@@ -396,7 +396,7 @@
     var id = VIDEOS[el.dataset.video];
     if (!id) return;
     el.className = "player ready";
-    el.innerHTML = '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy">' +
+    el.innerHTML = '<img src="assets/video-cover.jpg" alt="" width="1280" height="720" loading="lazy">' +
       '<button class="play" type="button" aria-label="Play video"></button>';
     el.addEventListener("click", function () {
       el.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id +
