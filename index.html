@@ -104,7 +104,7 @@
     <!-- Screens -->
     <div class="block">
       <h3><span lang="en">Screens</span><span lang="pt">Telas</span></h3>
-      <p class="muted shots-note"><span lang="en">Android app (React Native). Tap a screen to open it full size.</span><span lang="pt">App Android (React Native). Toque numa tela para abrir em tamanho real.</span></p>
+      <p class="muted shots-note"><span lang="en">Android app (React Native). Tap a screen to enlarge it.</span><span lang="pt">App Android (React Native). Toque numa tela para ampliar.</span></p>
       <div class="shots phone">
         <figure><a href="assets/screens/app-bill-review.jpg" target="_blank" rel="noopener"><img src="assets/screens/app-bill-review.jpg" width="470" height="916" loading="lazy" alt="Bills screen listing bills read from Gmail, each with amount, due date, suggested category and Approve and Review buttons"></a><figcaption><span lang="en">Bills read from Gmail, waiting for approval</span><span lang="pt">Contas lidas do Gmail, aguardando aprovação</span></figcaption></figure>
         <figure><a href="assets/screens/app-dashboard.jpg" target="_blank" rel="noopener"><img src="assets/screens/app-dashboard.jpg" width="470" height="916" loading="lazy" alt="Dashboard with income, expenses and balance for the month and a bar for each category"></a><figcaption><span lang="en">Monthly dashboard by category</span><span lang="pt">Dashboard do mês por categoria</span></figcaption></figure>
@@ -158,7 +158,7 @@
           <button type="button" class="prev" aria-label="Previous diagram">←</button>
           <span class="count" aria-live="polite">1 / 5</span>
           <button type="button" class="next" aria-label="Next diagram">→</button>
-          <span class="muted hint"><span lang="en">Tap a diagram to open it full size</span><span lang="pt">Toque no diagrama para abrir em tamanho real</span></span>
+          <span class="muted hint"><span lang="en">Tap a diagram to enlarge it, tap again to zoom</span><span lang="pt">Toque no diagrama para ampliar; toque de novo para dar zoom</span></span>
         </div>
       </div>
     </div>
@@ -402,6 +402,50 @@
     c.querySelector(".next").addEventListener("click", function () { go(index() + 1); });
     track.addEventListener("scroll", function () { count.textContent = (index() + 1) + " / " + n; });
   });
+
+  // Lightbox: images open over the page, with a close button, instead of in a new tab
+  (function () {
+    var lb = document.createElement("div");
+    lb.className = "lightbox"; lb.hidden = true;
+    lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true");
+    lb.innerHTML = '<div class="lb-bar"><p class="lb-cap"></p>' +
+      '<button type="button" class="lb-close"><span lang="en">✕ Close</span><span lang="pt">✕ Fechar</span></button></div>' +
+      '<div class="lb-stage"><img alt=""></div>';
+    document.body.appendChild(lb);
+    var img = lb.querySelector("img"), cap = lb.querySelector(".lb-cap"), stage = lb.querySelector(".lb-stage");
+    var btn = lb.querySelector(".lb-close"), opener = null;
+    function hide() {
+      if (lb.hidden) return;
+      lb.hidden = true; lb.classList.remove("zoom"); img.style.width = ""; img.removeAttribute("src");
+      document.documentElement.style.overflow = "";
+      if (opener) opener.focus();
+    }
+    function close() { if (!lb.hidden) history.back(); }
+    function open(a) {
+      opener = a;
+      img.src = a.href; img.alt = a.querySelector("img").alt;
+      var fc = a.parentNode.querySelector("figcaption");
+      cap.innerHTML = fc ? fc.innerHTML : "";
+      lb.hidden = false; document.documentElement.style.overflow = "hidden";
+      history.pushState({ lightbox: true }, "");
+      btn.focus();
+    }
+    document.querySelectorAll(".shots a, .carousel figure a").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault(); open(a);
+      });
+    });
+    btn.addEventListener("click", close);
+    stage.addEventListener("click", function (e) {
+      if (e.target !== img) { close(); return; }
+      var full = /\.svg$/.test(img.src) ? 1600 : img.naturalWidth;
+      if (lb.classList.contains("zoom")) { lb.classList.remove("zoom"); img.style.width = ""; }
+      else if (full > img.clientWidth + 40) { lb.classList.add("zoom"); img.style.width = full + "px"; }
+    });
+    window.addEventListener("popstate", hide);
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+  })();
 </script>
 </body>
 </html>
