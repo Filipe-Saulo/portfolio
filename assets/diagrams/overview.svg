@@ -1,0 +1,33 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 -93 900 506' role='img'><title>System overview</title><style>text{font-family:'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;fill:#e6e9ef;font-size:14px}.box{fill:#1b1f27;stroke:#4a5366;stroke-width:1.5}.core{fill:#1b2c27;stroke:#5cc2a5}.edge{stroke:#8a93a6;stroke-width:1.5;fill:none}.small{font-size:12px;fill:#9aa3ad}.bold{font-weight:600}</style><rect y='-93' width='900' height='506' fill='#15171c'/>
+          <path class="edge" d="M220 58 C 280 58, 280 115, 330 115"/>
+          <path class="edge" d="M220 150 L 330 150"/>
+          <path class="edge" d="M220 242 C 280 242, 280 185, 330 185"/>
+          <path class="edge" d="M570 150 C 625 150, 625 43, 680 43"/>
+          <path class="edge" d="M570 150 C 625 150, 625 109, 680 109"/>
+          <path class="edge" d="M570 150 C 625 150, 625 175, 680 175"/>
+          <path class="edge" d="M570 150 C 625 150, 625 241, 680 241"/>
+
+          <rect class="box" x="20" y="30" width="200" height="56" rx="10"/>
+          <text class="bold" x="36" y="54">Android app</text><text class="small" x="36" y="73">React Native · Expo</text>
+          <rect class="box" x="20" y="122" width="200" height="56" rx="10"/>
+          <text class="bold" x="36" y="146">Web admin panel</text><text class="small" x="36" y="165">React · Vite · nginx</text>
+          <rect class="box" x="20" y="214" width="200" height="56" rx="10"/>
+          <text class="bold" x="36" y="238">MCP client</text><text class="small" x="36" y="257">read-only, personal token</text>
+
+          <rect class="box core" x="330" y="90" width="240" height="120" rx="12"/>
+          <text class="bold" x="350" y="122">API · .NET</text>
+          <text class="small" x="350" y="146">Controller → Service → Repository</text>
+          <text class="small" x="350" y="166">Identity · JWT · EF Core</text>
+          <text class="small" x="350" y="186">Azure Container Apps (scale to zero)</text>
+
+          <rect class="box" x="680" y="20" width="200" height="46" rx="10"/>
+          <text x="696" y="48">Azure SQL</text>
+          <rect class="box" x="680" y="86" width="200" height="46" rx="10"/>
+          <text x="696" y="114">Claude (Anthropic)</text>
+          <rect class="box" x="680" y="152" width="200" height="46" rx="10"/>
+          <text x="696" y="180">Gmail API (read-only)</text>
+          <rect class="box" x="680" y="218" width="200" height="46" rx="10"/>
+          <text x="696" y="246">E-mail / SMS codes</text>
+
+          <text class="small" x="20" y="305">GitHub Actions: unit + integration tests, AI evals → Docker image on GHCR → deploy to Azure via OIDC on every merge to main</text>
+        </svg>

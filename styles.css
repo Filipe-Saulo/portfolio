@@ -168,3 +168,38 @@ h3 { font-size: 19px; }
 
 #contact { border-bottom: 0; }
 footer { padding: 32px 0 56px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+
+/* Screens */
+.shots-note { font-size: 15px; margin: 18px 0 0; }
+.shots { display: grid; gap: 14px; margin-top: 12px; }
+.shots figure { margin: 0; }
+.shots a { display: block; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #000; }
+.shots a:hover { border-color: var(--accent); }
+.shots img { display: block; width: 100%; height: auto; }
+.shots figcaption { font-size: 13.5px; color: var(--muted); margin-top: 6px; line-height: 1.35; }
+.shots.phone { grid-template-columns: repeat(5, 1fr); }
+.shots.web { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 760px) {
+  .shots.phone { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 46%; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x proximity; }
+  .shots.phone figure { scroll-snap-align: start; }
+  .shots.web { grid-template-columns: 1fr; }
+}
+
+/* Diagram carousel */
+.carousel { margin-top: 18px; }
+.carousel .track {
+  display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+  border: 1px solid var(--line); border-radius: var(--radius); background: #15171c;
+}
+.carousel .track::-webkit-scrollbar { display: none; }
+.carousel figure { flex: 0 0 100%; margin: 0; scroll-snap-align: center; }
+.carousel img { display: block; width: 100%; height: auto; }
+.carousel figcaption { font-size: 14px; color: #b9c0cc; padding: 10px 16px 12px; border-top: 1px solid #2a3035; }
+.carousel-nav { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
+.carousel-nav button {
+  width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface);
+  color: var(--text); font: inherit; font-size: 18px; cursor: pointer;
+}
+.carousel-nav button:hover { border-color: var(--accent); }
+.carousel-nav .count { font-size: 14px; color: var(--muted); min-width: 44px; text-align: center; }
+.carousel-nav .hint { font-size: 13.5px; margin-left: auto; text-align: right; }
